@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./script.js"></script>
+    <style>
+      
+    </style>
+</head>
+<body  style="background-image: url('');">
+    <div class="row " style="height:100%;">
+    <div class="col-4"></div>
+    <div class="col-4 container mt-5">
+        <h1 style="text-align: center; color: rgb(244, 239, 239);" >Calculator</h1>
+        <input id="result" type="text" class="form-control" style="text-align: right;"><br>
+    <div class="tb1">
+        <table class="table">
+         <tr>
+            <td><button id="seven" onclick="displayNumber(7)" class="btn btn-dark w-100 ">7</button></td>
+            <td><button id="eight" onclick="displayNumber(8)" class="btn btn-dark w-100">8</button></td>
+            <td><button id="nine" onclick="displayNumber(9)" class="btn btn-dark w-100">9</button></td>
+            <td><button id="mul" onclick="displayNumber('*')" class="btn btn-dark w-100" style="background-color: rgb(233, 126, 4);">&#215</button></td>
+         </tr>
+         <tr>
+            <td><button id="four" onclick="displayNumber(4)" class="btn btn-dark w-100">4</button></td>
+            <td><button id="five" onclick="displayNumber(5)" class="btn btn-dark w-100">5</button></td>
+            <td><button id="six" onclick="displayNumber(6)" class="btn btn-dark w-100">6</button></td>
+            <td><button id="sub" onclick="displayNumber('-')" class="btn btn-dark w-100" style="background-color: rgb(233, 126, 4)">-</button></td>
+         </tr>
+         <tr>
+            <td><button id="one" onclick="displayNumber(1)" class="btn btn-dark w-100">1</button></td>
+            <td><button id="two" onclick="displayNumber(2)" class="btn btn-dark w-100">2</button></td>
+            <td><button id="three" onclick="displayNumber(3)" class="btn btn-dark w-100">3</button></td>
+            <td><button id="add" onclick="displayNumber('+')" class="btn btn-dark w-100" style="background-color: rgb(233, 126, 4);" >&#43</button></td>
+         </tr>
+         <tr>
+            <td><button id="twozero" onclick="displayNumber('00')" class="btn btn-dark w-100">00</button></td>
+            <td><button id="zero" onclick="displayNumber(0)" class="btn btn-dark w-100">0</button></td>
+            <td><button id="dot" onclick="displayNumber('.')" class="btn btn-dark w-100">.</button></td>
+            <td><button id="divition" onclick="displayNumber('/')" class="btn btn-dark w-100" style="background-color: rgb(233, 126, 4);" >&#247</button></td>
+         </tr>
+         <tr>
+            <td><button id="ac" onclick="clearbox()" class="btn btn-dark w-100">AC</button></td>
+            <td><button id="del" onclick="removelastitem()" class="btn btn-dark w-100">&#9003</button></td>
+            <td colspan="2"><button id="equal" onclick="evaluateexp()" class="btn w-100" style="background-color: rgb(233, 126, 4);">&#61</button></td>
+            
+         </tr>
+
+        </table>
+    </div>
+    </div>
+    <div class="col-4"></div>
+    </div>
+
+</body>
+<script>
+    // 1.display number is text box
+function displayNumber(num){
+    result.value+=num
+}
+function clearbox(){
+    result.value=""
+}
+function evaluateexp(){
+    result.value=eval(result.value)
+}
+function removellastitem(){
+    result.value=result.value.slice(0,-1)
+}
+</script>
+</html>
